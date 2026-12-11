@@ -11,4 +11,4 @@ The course is produced with AI (Claude) and reviewed and approved by a human. Wh
 |---|---|---|---|---|
 | — | — | No corrections yet. | — | — |
 
-Severity: **critical** errors (wrong safety or legal statement) get a pinned comment and an on-screen correction card within 48 h; other errors are listed here and in the pinned comment.
+Every verified correction is listed here and in the video's pinned comment. A **blocker** error (e.g. a wrong safety or legal statement) is fixed by re-rendering and re-uploading the episode; the old video is unlisted and points to the new one.
