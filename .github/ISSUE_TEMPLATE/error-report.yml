@@ -1,0 +1,21 @@
+name: Report a mistake
+description: Something in an episode is wrong, outdated or unclear
+labels: ["errata"]
+body:
+  - type: input
+    id: episode
+    attributes: {label: Episode ID, placeholder: "M08a-E04"}
+    validations: {required: true}
+  - type: input
+    id: timestamp
+    attributes: {label: Timestamp, placeholder: "04:12"}
+  - type: textarea
+    id: what
+    attributes: {label: What is wrong, description: "Quote what was said or shown, and what is correct. Add a source if you have one."}
+    validations: {required: true}
+  - type: dropdown
+    id: severity
+    attributes:
+      label: How serious is it?
+      options: ["Wrong safety or legal statement", "Technically wrong", "Outdated", "Unclear or typo"]
+    validations: {required: true}
