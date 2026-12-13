@@ -1,7 +1,7 @@
 # Errata — Industrial Cyber School
 
 Corrections to the episodes and the [OT Security Notes](https://industrialcyberschool.com/notes/) of [Industrial Cyber School](https://industrialcyberschool.com), a free course on OT / industrial cybersecurity.
-Episodes: Produced with AI (Claude) · AI voice · release approved by a human. The notes are produced with AI (Claude) too, and a human approves every release. When we get something wrong, it is fixed here and, for videos, in the pinned comment; a note is fixed in its source.
+Episodes carry the disclosure "Produced with AI (Claude) · AI voice · release approved by a human". The notes are produced with AI (Claude) too, and a human approves every release. When we get something wrong, it is fixed here and, for videos, in the pinned comment; a note is fixed in its source.
 
 **Found a mistake?** [Open an issue](https://github.com/industrialcyberschool/errata/issues/new/choose) and include the episode ID and timestamp (e.g. `M08a-E04` at 04:12) or the note number and page (e.g. Note 301, page 4).
 
