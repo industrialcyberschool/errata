@@ -8,7 +8,11 @@ body:
     validations: {required: true}
   - type: input
     id: timestamp
-    attributes: {label: Timestamp (for videos), description: "Optional. For a note, give the page instead in the next field.", placeholder: "04:12"}
+    attributes: {label: Timestamp (for videos), description: "Optional. For a note, leave this empty and use \"Page (for notes)\" below.", placeholder: "04:12"}
+    validations: {required: false}
+  - type: input
+    id: page
+    attributes: {label: Page (for notes), description: "Optional. The page number in the note's PDF (poster: leave empty).", placeholder: "3"}
     validations: {required: false}
   - type: textarea
     id: what
