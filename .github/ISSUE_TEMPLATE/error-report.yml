@@ -1,14 +1,15 @@
 name: Report a mistake
-description: Something in an episode is wrong, outdated or unclear
+description: Something in an episode or a note is wrong, outdated or unclear
 labels: ["errata"]
 body:
   - type: input
     id: episode
-    attributes: {label: Episode ID, placeholder: "M08a-E04"}
+    attributes: {label: Episode or note ID, description: "Episode ID for a video, or the note number for an OT Security Note (industrialcyberschool.com/notes).", placeholder: "M08a-E04 or Note 301"}
     validations: {required: true}
   - type: input
     id: timestamp
-    attributes: {label: Timestamp, placeholder: "04:12"}
+    attributes: {label: Timestamp (for videos), description: "Optional. For a note, give the page instead in the next field.", placeholder: "04:12"}
+    validations: {required: false}
   - type: textarea
     id: what
     attributes: {label: What is wrong, description: "Quote what was said or shown, and what is correct. Add a source if you have one."}
